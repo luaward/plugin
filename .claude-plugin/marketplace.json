@@ -5,15 +5,15 @@
     "email": "support@luaward.com"
   },
   "metadata": {
-    "description": "Official Luaward plugins for Luau script protection, licensing, and live Roblox in-game and Studio QA automation.",
-    "version": "0.2.7"
+    "description": "Official Luaward plugins for Luau script protection, licensing, live Roblox in-game QA, and Windows Computer Use automation.",
+    "version": "0.2.8"
   },
   "plugins": [
     {
       "name": "luaward",
       "source": "./",
-      "description": "Luau script protection, licensing, and live Roblox in-game and Studio QA automation for AI agents.",
-      "version": "0.2.7",
+      "description": "Luau script protection, licensing, live Roblox in-game QA, and Windows Computer Use automation for AI agents.",
+      "version": "0.2.8",
       "author": {
         "name": "Luaward",
         "url": "https://luaward.com"

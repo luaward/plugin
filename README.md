@@ -19,7 +19,7 @@ The **Luaward** plugin connects Antigravity to your Luaward workspace over Luawa
 
 - **Workspace & Protection**: create and deploy protected Luau scripts (`fast`, `balanced`, `max`), stage drafts (`publish: false`), test builds, promote/roll back live versions (`promote_build`), manage license keys/HWID resets, and resolve player error reports.
 - **Live Game QA & Profiling**: inspect connected sessions, run isolated tests (`run_and_collect` with `clean_env` and resource cleanup via `cleanup_run`), profile FPS/memory (`benchmark_session`), inspect UI handles (`gui_snapshot`), and interact safely (`ui_controls`).
-- **Windows + Potassium + Roblox Studio (Optional Hybrid Bridge)**: combine Luaward Cloud with `@luaward/mcp` (`npx -y @luaward/mcp`) on Windows for hardware Win32 input (`os_click`, `desktop_mouse`, `desktop_keyboard`, `desktop_screenshot`), Potassium auto-inject (`editor_tabs`), and Roblox Studio workflows (`studio_mirror_remotes`, `studio_mirror_gui`, `studio_diff`, `studio_to_live`, `studio_publish`, `live_scripts_to_studio`, `compare_screens`).
+- **Windows Desktop & Visual QA (Optional Hybrid Bridge)**: combine Luaward Cloud (`https://luaward.com/mcp`) and local `file_path` script loading with `@luaward/mcp` (`npx -y @luaward/mcp`) on Windows for hardware Win32 input (`os_click`, `desktop_mouse`, `desktop_keyboard`), OS PNG screenshots and visual diffs (`desktop_screenshot`, `compare_screens`), window/process control (`desktop_launch`, `desktop_window`, `desktop_ui_tree`).
 
 ## Quick start
 
@@ -43,16 +43,16 @@ agy plugin install .
 
 Antigravity refreshes OAuth access tokens automatically. You can also generate a personal scoped MCP token (`lwm_...`) anytime at [dash.luaward.com/dashboard/ai](https://dash.luaward.com/dashboard/ai).
 
-### 3. Optional: Enable Windows Hybrid Bridge (`@luaward/mcp`)
+### 3. Optional: Enable Windows Desktop Bridge (`@luaward/mcp`)
 
-If you develop on Windows with **Potassium** (`http://127.0.0.1:8225/mcp`) and **Roblox Studio** (`%LOCALAPPDATA%\Roblox\mcp.bat`), add `@luaward/mcp` to your local MCP config alongside or instead of remote-only mode:
+If you develop on Windows and want hardware Win32 mouse/keyboard automation, window management, OS screenshots, and local `file_path` script loading, add `@luaward/mcp` to your local MCP config alongside your standalone Potassium or Roblox Studio MCP configs (if used):
 
 ```json
 {
   "mcpServers": {
     "luaward": {
       "command": "npx",
-      "args": ["-y", "@luaward/mcp@0.2.7"],
+      "args": ["-y", "@luaward/mcp@0.2.8"],
       "env": {
         "LUAWARD_MCP_TOKEN": "lwm_YOUR_48_HEX_TOKEN"
       }
@@ -85,7 +85,7 @@ Copy the authorization code shown after approving access on `luaward.com/oauth`,
 
 ### Live game tools return `"no game is connected"`
 
-Connect a live game session from the Luaward Dashboard ("Test in game"), or run the hybrid bridge (`@luaward/mcp`) on Windows with Potassium MCP Server enabled on port `8225` for zero-touch auto-inject.
+Connect a live game session from the Luaward Dashboard ("Test in game"), or run the workspace pair snippet inside your connected Roblox executor session.
 
 ## Links & Development
 
