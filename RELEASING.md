@@ -36,4 +36,3 @@ Before publishing to `github.com/luaward/antigravity-plugin` and submitting to t
 
 - **Claude Code Marketplace**: Host this directory at `github.com/luaward/antigravity-plugin`; users can install via `/plugin marketplace add luaward/antigravity-plugin`.
 - **Official MCP Registry**: See `/home/luaward/packages/mcp/server.json` and publish from `packages/mcp` with `mcp-publisher publish`.
-- **VS Code / OpenVSX (Cursor & Windsurf)**: See `/home/luaward/packages/vscode` (`luaward-vscode`) and publish with `vsce publish` / `ovsx publish`.
