@@ -52,7 +52,7 @@ If you develop on Windows with **Potassium** (`http://127.0.0.1:8225/mcp`) and *
   "mcpServers": {
     "luaward": {
       "command": "npx",
-      "args": ["-y", "@luaward/mcp@0.2.6"],
+      "args": ["-y", "@luaward/mcp@0.2.7"],
       "env": {
         "LUAWARD_MCP_TOKEN": "lwm_YOUR_48_HEX_TOKEN"
       }

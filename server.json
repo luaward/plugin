@@ -8,11 +8,21 @@
     "url": "https://github.com/luaward/antigravity-plugin",
     "source": "github"
   },
-  "version": "0.2.6",
+  "version": "0.2.7",
   "remotes": [
     {
       "type": "streamable-http",
       "url": "https://luaward.com/mcp"
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@luaward/mcp",
+      "version": "0.2.7",
+      "transport": {
+        "type": "stdio"
+      }
     }
   ]
 }
