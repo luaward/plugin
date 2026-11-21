@@ -1,0 +1,29 @@
+{
+  "name": "luaward",
+  "displayName": "Luaward",
+  "version": "0.2.6",
+  "description": "Luau script protection, licensing, and live Roblox in-game and Studio QA automation for AI agents.",
+  "author": {
+    "name": "Luaward",
+    "email": "support@luaward.com",
+    "url": "https://luaward.com"
+  },
+  "homepage": "https://luaward.com/docs/ai-tools/workspace-mcp",
+  "repository": "https://github.com/luaward/antigravity-plugin",
+  "logo": "assets/logo.svg",
+  "category": "Developer Tools",
+  "keywords": [
+    "luaward",
+    "luau",
+    "roblox",
+    "obfuscator",
+    "licensing",
+    "mcp",
+    "roblox-studio"
+  ],
+  "suggestedPrompts": [
+    "List my Luaward projects, scripts, and connected live Roblox game sessions.",
+    "Run a live in-game QA check on my Roblox session and inspect GUI controls and remotes.",
+    "Diff my open Roblox Studio place against the live game and mirror missing remotes or GUI."
+  ]
+}
