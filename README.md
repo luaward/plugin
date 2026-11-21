@@ -4,10 +4,10 @@
   </a>
 </p>
 <h1 align="center">
-  Luaward for Antigravity
+  Luaward Official AI Plugin
 </h1>
 <h3 align="center">
-  Luau script protection, licensing, and live Roblox in-game and Studio QA inside Antigravity
+  Luau script protection, licensing, and live Roblox in-game and Studio QA for Claude, Antigravity, Gemini CLI, Codex, and MCP agents
 </h3>
 <p align="center">
   Protect, build, test in a live Roblox session, inspect GUI and remotes, and sync with Roblox Studio directly from your coding agent.

@@ -20,11 +20,11 @@ agy plugin list --json
 - `rules/AGENTS.md`: Safety guardrails (untrusted game output handling, `run_and_collect` + `cleanup_run`, `gui_snapshot(diff_from="last")`, draft-first builds).
 - `skills/luaward-workspace/SKILL.md`: Workspace, build promotion, license keys, and error triage workflows.
 - `skills/luaward-live-qa/SKILL.md`: Live game QA, profiling, UI automation, and Roblox Studio bridge workflows.
-- `.claude-plugin/marketplace.json`: Marketplace catalog metadata for Claude Code (`/plugin marketplace add luaward/antigravity-plugin`).
+- `.claude-plugin/marketplace.json`: Marketplace catalog metadata for Claude Code (`/plugin marketplace add luaward/plugin`).
 
 ## Antigravity Partner Marketplace release checklist
 
-Before publishing to `github.com/luaward/antigravity-plugin` and submitting to the Antigravity Partner Marketplace:
+Before publishing to `github.com/luaward/plugin` and submitting to the Antigravity Partner Marketplace:
 
 1. Run `agy plugin validate . --strict --json` and confirm 0 errors and 0 warnings.
 2. Install locally and verify the logo, display name (`Luaward`), and all 3 `suggestedPrompts` render cleanly on both dark and light themes.
@@ -34,5 +34,5 @@ Before publishing to `github.com/luaward/antigravity-plugin` and submitting to t
 
 ## Publishing to other marketplaces
 
-- **Claude Code Marketplace**: Host this directory at `github.com/luaward/antigravity-plugin`; users can install via `/plugin marketplace add luaward/antigravity-plugin`.
+- **Claude Code Marketplace**: Host this directory at `github.com/luaward/plugin`; users can install via `/plugin marketplace add luaward/plugin`.
 - **Official MCP Registry**: See `/home/luaward/packages/mcp/server.json` and publish from `packages/mcp` with `mcp-publisher publish`.

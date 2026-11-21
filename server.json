@@ -5,7 +5,7 @@
   "description": "Luau script protection, licensing, live Roblox in-game QA, and Roblox Studio MCP sync.",
   "websiteUrl": "https://luaward.com/docs/ai-tools/workspace-mcp",
   "repository": {
-    "url": "https://github.com/luaward/antigravity-plugin",
+    "url": "https://github.com/luaward/plugin",
     "source": "github"
   },
   "version": "0.2.7",

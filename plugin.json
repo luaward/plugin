@@ -9,7 +9,7 @@
     "url": "https://luaward.com"
   },
   "homepage": "https://luaward.com/docs/ai-tools/workspace-mcp",
-  "repository": "https://github.com/luaward/antigravity-plugin",
+  "repository": "https://github.com/luaward/plugin",
   "logo": "assets/logo.svg",
   "category": "Developer Tools",
   "keywords": [
