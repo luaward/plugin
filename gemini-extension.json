@@ -1,0 +1,11 @@
+{
+  "name": "luaward",
+  "version": "0.2.7",
+  "description": "Luau script protection, licensing, and live Roblox in-game and Studio QA automation for AI agents.",
+  "contextFileName": "rules/AGENTS.md",
+  "mcpServers": {
+    "luaward": {
+      "httpUrl": "https://luaward.com/mcp"
+    }
+  }
+}

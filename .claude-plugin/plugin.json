@@ -1,0 +1,28 @@
+{
+  "name": "luaward",
+  "version": "0.2.7",
+  "description": "Luau script protection, licensing, and live Roblox in-game and Studio QA automation for AI agents.",
+  "author": {
+    "name": "Luaward",
+    "email": "support@luaward.com",
+    "url": "https://luaward.com"
+  },
+  "homepage": "https://luaward.com/docs/ai-tools/workspace-mcp",
+  "repository": "https://github.com/luaward/antigravity-plugin",
+  "license": "MIT",
+  "keywords": [
+    "luaward",
+    "luau",
+    "roblox",
+    "obfuscator",
+    "licensing",
+    "mcp",
+    "roblox-studio"
+  ],
+  "mcpServers": {
+    "luaward": {
+      "type": "http",
+      "url": "https://luaward.com/mcp"
+    }
+  }
+}
