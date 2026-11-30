@@ -1,7 +1,7 @@
 {
   "name": "luaward",
   "version": "0.2.8",
-  "description": "Luau script protection, licensing, live Roblox in-game QA, and Windows Computer Use automation for AI agents.",
+  "description": "Manage Luaward script builds, license keys, and authorized Roblox test sessions from Claude.",
   "author": {
     "name": "Luaward",
     "email": "support@luaward.com",
@@ -24,5 +24,6 @@
       "type": "http",
       "url": "https://luaward.com/mcp"
     }
-  }
+  },
+  "privacyPolicyUrl": "https://luaward.com/privacy"
 }

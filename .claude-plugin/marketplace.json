@@ -5,14 +5,14 @@
     "email": "support@luaward.com"
   },
   "metadata": {
-    "description": "Official Luaward plugins for Luau script protection, licensing, live Roblox in-game QA, and Windows Computer Use automation.",
+    "description": "Manage Luaward script builds, license keys, and authorized Roblox test sessions from Claude.",
     "version": "0.2.8"
   },
   "plugins": [
     {
       "name": "luaward",
       "source": "./",
-      "description": "Luau script protection, licensing, live Roblox in-game QA, and Windows Computer Use automation for AI agents.",
+      "description": "Manage Luaward script builds, license keys, and authorized Roblox test sessions from Claude.",
       "version": "0.2.8",
       "author": {
         "name": "Luaward",
