@@ -12,14 +12,14 @@ Use this skill when the user wants to organize projects, protect and deploy Luau
 ### 1. Discover Workspace Assets
 - Call `list_projects` to view projects and check project IDs.
 - Call `list_my_scripts` to list protected scripts, current live build numbers, and presets.
-- Call `get_script_source` to retrieve stored script source (when source retention is enabled) or `get_build` to inspect compiler status, size, and build state.
+- Call `get_build` to inspect compiler status, size, and build state. Keep the local original because Luaward retains source for internal rebuilds and does not provide readback.
 - Use `get_notes`, `save_note`, and `delete_note` to track release checklists or per-script QA notes inside the workspace.
 
 ### 2. Safe Build & Promotion Pipeline (`draft -> test -> promote_build`)
-- **Create a new protected script**: call `create_script` with `name`, `source`, optional `project_id`, `preset` (`fast`, `balanced`, or `max`), `store_source`, and `wait` (`0..60` seconds).
+- **Create a new protected script**: call `create_script` with `name`, `source`, optional `project_id`, `preset` (`fast`, `balanced`, or `max`), and `wait` (`0..60` seconds).
 - **Deploy an update safely**:
   1. Call `deploy_script` with `script`, `source`, optional `preset`, `wait`, and `publish: false` (or `draft: true`) so live users are unaffected.
-  2. Test the draft build in a connected game session using `run_script` with `mode: "build"`.
+  2. Test the draft build in a connected game session using `pulse_run` with `mode: "build"`.
   3. Promote the tested build to live with `promote_build`. (To roll back later, call `promote_build` targeting an earlier build version.)
 - **Enable/disable or archive**: use `toggle_script` to pause/resume delivery and `archive_script` to retire unused scripts.
 - If workspace approvals are enabled, inspect approval status with `get_approval`.

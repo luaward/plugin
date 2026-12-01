@@ -2,13 +2,13 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.luaward/mcp",
   "title": "Luaward",
-  "description": "Luau script protection, licensing, live Roblox in-game QA, and Windows Computer Use.",
+  "description": "Luau script protection, licensing, Pulse live in-game QA, and Windows Computer Use.",
   "websiteUrl": "https://luaward.com/docs/ai-tools/workspace-mcp",
   "repository": {
     "url": "https://github.com/luaward/plugin",
     "source": "github"
   },
-  "version": "0.2.10",
+  "version": "0.3.0",
   "remotes": [
     {
       "type": "streamable-http",
@@ -19,7 +19,7 @@
     {
       "registryType": "npm",
       "identifier": "@luaward/mcp",
-      "version": "0.2.10",
+      "version": "0.3.0",
       "transport": {
         "type": "stdio"
       }

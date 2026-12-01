@@ -18,7 +18,7 @@
 The **Luaward** plugin connects Antigravity to your Luaward workspace over Luaward's hosted MCP server (`https://luaward.com/mcp`) using OAuth 2.1, and pairs two specialized skills (`luaward-workspace` and `luaward-live-qa`) plus workspace safety rules (`rules/AGENTS.md`).
 
 - **Workspace & Protection**: create and deploy protected Luau scripts (`fast`, `balanced`, `max`), stage drafts (`publish: false`), test builds, promote/roll back live versions (`promote_build`), manage license keys/HWID resets, and resolve player error reports.
-- **Live Game QA & Profiling**: inspect connected sessions, run isolated tests (`run_and_collect` with `clean_env` and resource cleanup via `cleanup_run`), profile FPS/memory (`benchmark_session`), inspect UI handles (`gui_snapshot`), and interact safely (`ui_controls`).
+- **Live Game QA & Profiling (Pulse)**: inspect connected sessions (`pulse_sessions`), run isolated tests (`pulse_execqa` with `clean_env` and cleanup via `pulse_cleanup`), rejoin servers (`pulse_rejoin`), profile FPS/memory (`pulse_benchmark`), inspect UI handles (`pulse_snapshot`), and interact safely (`pulse_controls`).
 - **Windows Desktop & Visual QA (Optional Hybrid Bridge)**: combine Luaward Cloud (`https://luaward.com/mcp`) and local `file_path` script loading with `@luaward/mcp` (`npx -y @luaward/mcp`) on Windows for hardware Win32 input (`os_click`, `desktop_mouse`, `desktop_keyboard`), OS PNG screenshots and visual diffs (`desktop_screenshot`, `compare_screens`), window/process control (`desktop_launch`, `desktop_window`, `desktop_ui_tree`).
 
 ## Quick start
@@ -43,16 +43,16 @@ agy plugin install .
 
 Antigravity refreshes OAuth access tokens automatically. You can also generate a personal scoped MCP token (`lwm_...`) anytime at [dash.luaward.com/dashboard/ai](https://dash.luaward.com/dashboard/ai).
 
-### 3. Optional: Enable Windows Desktop Bridge (`@luaward/mcp`)
+### 3. Optional: Set up the local bridge (`@luaward/mcp`)
 
-If you develop on Windows and want hardware Win32 mouse/keyboard automation, window management, OS screenshots, and local `file_path` script loading, add `@luaward/mcp` to your local MCP config alongside your standalone Potassium or Roblox Studio MCP configs (if used):
+Use the local bridge with Node.js 20 or later for local Luau files and Windows desktop tools. Connect your game from **Pulse** before using live game tools.
 
 ```json
 {
   "mcpServers": {
     "luaward": {
       "command": "npx",
-      "args": ["-y", "@luaward/mcp@0.2.8"],
+      "args": ["-y", "@luaward/mcp"],
       "env": {
         "LUAWARD_MCP_TOKEN": "lwm_YOUR_48_HEX_TOKEN"
       }
@@ -85,7 +85,7 @@ Copy the authorization code shown after approving access on `luaward.com/oauth`,
 
 ### Live game tools return `"no game is connected"`
 
-Connect a live game session from the Luaward Dashboard ("Test in game"), or run the workspace pair snippet inside your connected Roblox executor session.
+Connect a live game session from the Luaward Dashboard (**Pulse**), or run the workspace pair snippet inside your connected Roblox executor session.
 
 ## Links & Development
 
