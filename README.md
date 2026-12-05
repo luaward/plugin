@@ -4,7 +4,7 @@ Luaward connects Claude to your Luaward workspace so you can inspect protected L
 
 ## Connect your workspace
 
-Sign in through Luaward OAuth and choose an eligible Pro or Studio workspace where you are an owner or admin. Review the permissions on the consent page. In Luaward, open **AI & MCP** to manage or revoke the connection. Connect your own test game from **Test in game** before using its game tools.
+Sign in through Luaward OAuth and choose an eligible Pro or Studio workspace where you are an owner or admin. Review the permissions on the consent page. In Luaward, open **AI & MCP** to manage or revoke the connection. Connect your own test game from **Pulse** before using its game tools.
 
 Try asking Claude to show the latest build for a test script or summarize its recent errors. When you ask Claude to upload a new version, it can stage a draft for you to check before you publish it to players.
 

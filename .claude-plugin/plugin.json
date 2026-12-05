@@ -1,6 +1,6 @@
 {
   "name": "luaward",
-  "version": "0.2.8",
+  "version": "0.3.0",
   "description": "Manage Luaward script builds, license keys, and authorized Roblox test sessions from Claude.",
   "author": {
     "name": "Luaward",
@@ -8,6 +8,7 @@
     "url": "https://luaward.com"
   },
   "homepage": "https://luaward.com/docs/ai-tools/workspace-mcp",
+  "icon": "./.claude-plugin/icon.png",
   "repository": "https://github.com/luaward/plugin",
   "license": "MIT",
   "keywords": [
