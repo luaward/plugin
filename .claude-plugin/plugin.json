@@ -1,6 +1,6 @@
 {
   "name": "luaward",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "description": "Luau script protection, licensing, Pulse live in-game QA, and Windows Computer Use automation for AI agents.",
   "author": {
     "name": "Luaward",

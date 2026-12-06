@@ -12,7 +12,7 @@ Use this skill when the user wants to organize projects, protect and deploy Luau
 ### 1. Discover Workspace Assets
 - Call `list_projects` to view projects and check project IDs.
 - Call `list_my_scripts` to list protected scripts, active live build IDs (`live vX [build <id>]`), ready draft build IDs, and presets.
-- Call `list_builds` to list a script's recent builds with explicit `[LIVE/ACTIVE]` and `[DRAFT]` badges and exact build IDs.
+- Call `list_builds` to list a script's recent builds with explicit `[LIVE/ACTIVE]` and `[DRAFT]` badges, per-build `#N` numbers, engine/version, preset source, and exact build IDs. Script tools accept a script ID, exact name, or `"Project/Name"` (and return ranked closest matches if a name does not match exactly).
 - Call `get_build` (accepting a specific `build_id`, `"live"` / `"active"`, or `"latest"`) to inspect compiler status, size, and build state. Keep the local original because Luaward retains source for internal rebuilds and does not provide readback.
 - Use `get_notes`, `save_note`, and `delete_note` to track release checklists or per-script QA notes inside the workspace.
 
