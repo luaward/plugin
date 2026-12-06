@@ -30,7 +30,7 @@ Before publishing to `github.com/luaward/plugin` and submitting to the Antigravi
 2. Install locally and verify the logo, display name (`Luaward`), and all 3 `suggestedPrompts` render cleanly on both dark and light themes.
 3. Complete a fresh OAuth sign-in via **Authenticate** on `https://luaward.com/mcp` and verify cloud tools appear in `tools/list`.
 4. Test `list_projects`, `list_my_scripts`, and `pulse_sessions` against a live workspace, restart Antigravity, and verify token refresh/reconnect succeeds.
-5. Bump `version` in `plugin.json` on each release, tag in Git (`v0.2.6`), and keep `packages/mcp/server.json` in sync for the Official MCP Registry (`mcp-publisher publish`).
+5. Bump `version` in `plugin.json` on each release, tag in Git (`v0.3.1`), and keep `packages/mcp/server.json` in sync for the Official MCP Registry (`mcp-publisher publish`).
 
 ## Publishing to other marketplaces
 
