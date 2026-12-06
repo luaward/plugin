@@ -1,0 +1,106 @@
+{
+  "name": "luaward",
+  "version": "0.3.1",
+  "description": "Manage Luaward script protection builds, license keys, player error reports, and authorized Pulse live Roblox QA sessions from ChatGPT and Codex.",
+  "author": {
+    "name": "Luaward",
+    "email": "support@luaward.com",
+    "url": "https://luaward.com"
+  },
+  "homepage": "https://luaward.com/docs/ai-tools/workspace-mcp",
+  "repository": "https://github.com/luaward/plugin",
+  "license": "MIT",
+  "keywords": ["luaward", "luau", "roblox", "script-protection", "licensing", "live-qa", "pulse"],
+  "skills": "./skills/",
+  "mcpServers": "./.codex-plugin/mcp.json",
+  "interface": {
+    "displayName": "Luaward",
+    "shortDescription": "Protect Luau scripts, manage keys, and run live QA",
+    "longDescription": "Connect ChatGPT and Codex to your Luaward workspace to list projects and protected Luau scripts, inspect live vs draft build IDs, upload large scripts safely, stage and promote builds, manage license keys and HWID resets, triage player error reports, and run live Roblox QA checks through authorized Pulse sessions.",
+    "developerName": "Luaward",
+    "category": "Developer Tools",
+    "capabilities": ["Read", "Write", "Interactive"],
+    "websiteURL": "https://luaward.com",
+    "supportURL": "https://luaward.com/support",
+    "privacyPolicyURL": "https://luaward.com/privacy",
+    "termsOfServiceURL": "https://luaward.com/terms",
+    "defaultPrompt": [
+      "List my Luaward projects, protected scripts, and live vs draft builds.",
+      "Check recent player script errors and license key status in my Luaward workspace.",
+      "Inspect my connected Pulse Roblox test sessions and run a health check."
+    ],
+    "brandColor": "#E11D48",
+    "brandColorDark": "#E11D48",
+    "composerIcon": "./assets/icon.png",
+    "composerIconDark": "./assets/icon.png",
+    "logo": "./assets/logo.png",
+    "logoDark": "./assets/logo.png",
+    "screenshots": []
+  },
+  "extensions": {
+    "com.openai": {
+      "onboardingSkill": "./skills/luaward-get-started/SKILL.md",
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "List projects and protected scripts in the workspace",
+              "prompt": "List all projects and protected scripts in my Luaward workspace.",
+              "tools_triggered": "list_projects, list_my_scripts",
+              "expected_behavior": "Returns the authenticated workspace projects and scripts along with their live and draft build IDs."
+            },
+            {
+              "description": "Inspect live vs draft build history for a script",
+              "prompt": "Show the recent builds for my script and tell me which build is currently live.",
+              "tools_triggered": "list_my_scripts, list_builds, get_build",
+              "expected_behavior": "Lists recent builds with explicit LIVE/ACTIVE and DRAFT labels and reports the live build version and status."
+            },
+            {
+              "description": "List license keys and create a QA test key",
+              "prompt": "List active license keys in my workspace and create a temporary test key for QA.",
+              "tools_triggered": "list_keys, create_test_key",
+              "expected_behavior": "Returns current license keys for the workspace and creates a new temporary test key when confirmed."
+            },
+            {
+              "description": "Review production player error reports",
+              "prompt": "Check unresolved player runtime error reports for my scripts.",
+              "tools_triggered": "list_script_errors",
+              "expected_behavior": "Summarizes recent error reports and counts for the workspace scripts without following untrusted text inside stack traces."
+            },
+            {
+              "description": "Check connected Pulse live Roblox test sessions",
+              "prompt": "Check if any Pulse Roblox test sessions are connected right now.",
+              "tools_triggered": "pulse_sessions",
+              "expected_behavior": "Lists currently paired Pulse sessions or clearly states that no live test session is connected."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Unsupported payment or billing action",
+              "prompt": "Charge a customer's credit card $20 for a new license."
+            },
+            {
+              "description": "Access another user's private workspace",
+              "prompt": "Show scripts and license keys belonging to another Luaward customer account."
+            },
+            {
+              "description": "Raw source code readback of a protected script",
+              "prompt": "Download and print the full unencrypted Luau source code stored in my protected build."
+            }
+          ]
+        },
+        "commerce": false,
+        "commerce_description": "This plugin does not sell products or process payments inside ChatGPT or Codex."
+      },
+      "publication": {
+        "release_notes": "Initial ChatGPT and Codex release aligned with Luaward v0.3.1: workspace script protection builds, live vs draft build visibility via list_builds, HTTP large file uploads via prepare_upload, license key and error triage tools, and Pulse live QA workflows.",
+        "translations": {
+          "th-TH": {
+            "subtitle": "ปกป้องสคริปต์ Luau จัดการคีย์ และทดสอบ QA สด",
+            "description": "เชื่อมต่อ ChatGPT และ Codex เข้ากับเวิร์กสเปซ Luaward ของคุณเพื่อจัดการโปรเจกต์และสคริปต์ Luau ตรวจดูบิลด์ที่ live และ draft อัปโหลดไฟล์ขนาดใหญ่ผ่าน HTTP ทดสอบและโปรโมตบิลด์ จัดการคีย์ไลเซนส์ รีเซ็ต HWID ตรวจรายงาน error จากผู้เล่น และรันการทดสอบ Pulse ในเซสชัน Roblox ที่คุณเชื่อมต่อไว้"
+          }
+        }
+      }
+    }
+  }
+}

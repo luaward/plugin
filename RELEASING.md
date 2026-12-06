@@ -21,6 +21,7 @@ agy plugin list --json
 - `skills/luaward-workspace/SKILL.md`: Workspace, build promotion, license keys, and error triage workflows.
 - `skills/luaward-live-qa/SKILL.md`: Live game QA, profiling, UI automation, and Roblox Studio bridge workflows.
 - `.claude-plugin/marketplace.json`: Marketplace catalog metadata for Claude Code (`/plugin marketplace add luaward/plugin`).
+- `.codex-plugin/plugin.json`, `.codex-plugin/mcp.json`, and `.agents/plugins/marketplace.json`: Codex & ChatGPT plugin manifest, MCP config, and repo marketplace catalog (`codex plugin marketplace add luaward/plugin`).
 
 ## Antigravity Partner Marketplace release checklist
 
@@ -35,4 +36,5 @@ Before publishing to `github.com/luaward/plugin` and submitting to the Antigravi
 ## Publishing to other marketplaces
 
 - **Claude Code Marketplace**: Host this directory at `github.com/luaward/plugin`; users can install via `/plugin marketplace add luaward/plugin`.
+- **ChatGPT & Codex (OpenAI Platform)**: Users can add the GitHub repo marketplace immediately via `codex plugin marketplace add luaward/plugin`. To build the clean Portable Agent Plugins ZIP for `https://platform.openai.com/plugins`, run `python3 infra/scripts/build_openai_plugin_zip.py` from the monorepo root.
 - **Official MCP Registry**: See `/home/luaward/packages/mcp/server.json` and publish from `packages/mcp` with `mcp-publisher publish`.

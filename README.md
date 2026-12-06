@@ -25,11 +25,14 @@ The **Luaward** plugin connects Antigravity to your Luaward workspace over Luawa
 
 ### 1. Install the plugin
 
-From Antigravity **Customizations -> Plugins** (once published to the Marketplace), find **Luaward** and click **Install**. Or install directly from a local checkout:
+From Antigravity **Customizations -> Plugins** (once published to the Marketplace), find **Luaward** and click **Install**. Or install directly from a local checkout or via Codex CLI:
 
 ```sh
 agy plugin validate .
 agy plugin install .
+
+# Or add the Codex plugin marketplace directly from GitHub:
+codex plugin marketplace add luaward/plugin
 ```
 
 ### 2. Connect your Luaward account (OAuth 2.1)

@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "luaward": {
+      "type": "http",
+      "url": "https://luaward.com/mcp",
+      "oauth_resource": "https://luaward.com/mcp"
+    }
+  }
+}
