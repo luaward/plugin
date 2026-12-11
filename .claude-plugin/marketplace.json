@@ -6,14 +6,14 @@
   },
   "metadata": {
     "description": "Manage Luaward script builds, license keys, and authorized Roblox test sessions from Claude.",
-    "version": "0.3.2"
+    "version": "0.3.3"
   },
   "plugins": [
     {
       "name": "luaward",
       "source": "./",
       "description": "Manage Luaward script builds, license keys, and authorized Roblox test sessions from Claude.",
-      "version": "0.3.2",
+      "version": "0.3.3",
       "author": {
         "name": "Luaward",
         "url": "https://luaward.com"
