@@ -1,6 +1,6 @@
 {
   "name": "luaward",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "Manage Luaward script builds, license keys, and authorized Roblox test sessions from Claude.",
   "author": {
     "name": "Luaward",
