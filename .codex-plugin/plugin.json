@@ -1,6 +1,6 @@
 {
   "name": "luaward",
-  "version": "0.3.2",
+  "version": "2.30.1",
   "description": "Manage Luaward script protection builds, license keys, player error reports, and authorized Pulse live Roblox QA sessions from ChatGPT and Codex.",
   "author": {
     "name": "Luaward",
@@ -93,7 +93,7 @@
         "commerce_description": "This plugin does not sell products or process payments inside ChatGPT or Codex."
       },
       "publication": {
-        "release_notes": "Luaward v0.3.2 release: safe 45s per-call waits on pulse_result and pulse_logs, deduplicated and filterable pulse_exec console output, immediate detached start acks, pulse_rejoin wait_ready live ping and dying-session protection, pulse_controls set_option for dropdowns/multi-dropdowns/sliders/inputs, missing-scope notices on HTTP MCP, and Project/Name script lookup with closest-match suggestions.",
+        "release_notes": "Luaward v2.30.1 unifies package versioning across all SDKs, CLI, MCP, and plugins with full v2.30.1 tool parity (including script target games, loader rotation, stable builds, services, players, and gateways). The local MCP bridge reads Luau files and compares two supplied PNG images.",
         "translations": {
           "th-TH": {
             "subtitle": "ปกป้องสคริปต์ Luau จัดการคีย์ และทดสอบ QA สด",

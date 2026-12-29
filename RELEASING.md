@@ -19,7 +19,7 @@ agy plugin list --json
 - `assets/logo.svg`: Square (`128x128` viewBox with padding) Luaward brand mark.
 - `rules/AGENTS.md`: Safety guardrails (untrusted game output handling, `pulse_execqa` + `pulse_cleanup`, `pulse_snapshot(diff_from="last")`, draft-first builds).
 - `skills/luaward-workspace/SKILL.md`: Workspace, build promotion, license keys, and error triage workflows.
-- `skills/luaward-live-qa/SKILL.md`: Live game QA, profiling, UI automation, and Roblox Studio bridge workflows.
+- `skills/luaward-live-qa/SKILL.md`: Live game QA, profiling, in-game UI interaction with Pulse, and PNG comparison.
 - `.claude-plugin/marketplace.json`: Marketplace catalog metadata for Claude Code (`/plugin marketplace add luaward/plugin`).
 - `.codex-plugin/plugin.json`, `.codex-plugin/mcp.json`, and `.agents/plugins/marketplace.json`: Codex & ChatGPT plugin manifest, MCP config, and repo marketplace catalog (`codex plugin marketplace add luaward/plugin`).
 
@@ -31,7 +31,7 @@ Before publishing to `github.com/luaward/plugin` and submitting to the Antigravi
 2. Install locally and verify the logo, display name (`Luaward`), and all 3 `suggestedPrompts` render cleanly on both dark and light themes.
 3. Complete a fresh OAuth sign-in via **Authenticate** on `https://luaward.com/mcp` and verify cloud tools appear in `tools/list`.
 4. Test `list_projects`, `list_my_scripts`, and `pulse_sessions` against a live workspace, restart Antigravity, and verify token refresh/reconnect succeeds.
-5. Bump `version` in `plugin.json` on each release, tag in Git (`v0.3.2`), and keep `packages/mcp/server.json` in sync for the Official MCP Registry (`mcp-publisher publish`).
+5. Bump `version` in `plugin.json` on each release, tag in Git (`v2.30.1`), and keep `packages/mcp/server.json` in sync for the Official MCP Registry (`mcp-publisher publish`).
 
 ## Publishing to other marketplaces
 

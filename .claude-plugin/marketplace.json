@@ -5,15 +5,15 @@
     "email": "support@luaward.com"
   },
   "metadata": {
-    "description": "Official Luaward plugins for Luau script protection, licensing, Pulse live in-game QA, and Windows Computer Use automation.",
-    "version": "0.3.2"
+    "description": "Official Luaward plugins for Luau script protection, licensing, and Pulse live in-game QA.",
+    "version": "2.30.1"
   },
   "plugins": [
     {
       "name": "luaward",
       "source": "./",
-      "description": "Luau script protection, licensing, Pulse live in-game QA, and Windows Computer Use automation for AI agents.",
-      "version": "0.3.2",
+      "description": "Luau script protection, licensing, and Pulse live in-game QA for AI agents.",
+      "version": "2.30.1",
       "author": {
         "name": "Luaward",
         "url": "https://luaward.com"
