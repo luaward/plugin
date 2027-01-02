@@ -12,7 +12,7 @@
   "repository": "https://github.com/luaward/plugin",
   "logo": "assets/logo.svg",
   "category": "Developer Tools",
-  "keywords": ["luaward", "luau", "roblox", "obfuscator", "licensing", "mcp", "roblox-studio"],
+  "keywords": ["luaward", "luau", "roblox", "obfuscator", "licensing", "mcp", "pulse", "performance"],
   "suggestedPrompts": [
     "List my Luaward projects, scripts, and connected live Roblox game sessions.",
     "Run a live in-game QA check on my Roblox session and inspect GUI controls and remotes.",

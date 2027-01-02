@@ -10,7 +10,7 @@
   "homepage": "https://luaward.com/docs/ai-tools/workspace-mcp",
   "repository": "https://github.com/luaward/plugin",
   "license": "MIT",
-  "keywords": ["luaward", "luau", "roblox", "script-protection", "licensing", "live-qa", "pulse"],
+  "keywords": ["luaward", "luau", "roblox", "script-protection", "licensing", "pulse", "performance"],
   "skills": "./skills/",
   "mcpServers": "./.codex-plugin/mcp.json",
   "interface": {

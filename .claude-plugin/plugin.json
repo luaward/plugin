@@ -10,7 +10,7 @@
   "homepage": "https://luaward.com/docs/ai-tools/workspace-mcp",
   "repository": "https://github.com/luaward/plugin",
   "license": "MIT",
-  "keywords": ["luaward", "luau", "roblox", "obfuscator", "licensing", "mcp", "roblox-studio"],
+  "keywords": ["luaward", "luau", "roblox", "obfuscator", "licensing", "mcp", "pulse", "performance"],
   "mcpServers": {
     "luaward": {
       "type": "http",

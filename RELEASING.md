@@ -1,6 +1,6 @@
 # Developing and Releasing the Luaward Official Plugin
 
-This package bundles Luaward's hosted OAuth 2.1 MCP server (`https://luaward.com/mcp`), `luaward-workspace` and `luaward-live-qa` skills, safety rules (`rules/AGENTS.md`), and marketplace metadata.
+This package bundles Luaward's hosted OAuth 2.1 MCP server (`https://luaward.com/mcp`), six skills (`luaward-get-started`, `luaward-workspace`, `luaward-pulse`, `luau-performance`, `luaward-keys-gateways`, `luaward-player-support`), safety rules (`rules/AGENTS.md`), and marketplace metadata.
 
 ## Local installation & strict validation
 
@@ -18,8 +18,12 @@ agy plugin list --json
 - `mcp_config.json`: Hosted Luaward Cloud MCP endpoint (`https://luaward.com/mcp` with OAuth 2.1 + PKCE discovery via `.well-known/oauth-authorization-server` and `.well-known/oauth-protected-resource/mcp`).
 - `assets/logo.svg`: Square (`128x128` viewBox with padding) Luaward brand mark.
 - `rules/AGENTS.md`: Safety guardrails (untrusted game output handling, `pulse_execqa` + `pulse_cleanup`, `pulse_snapshot(diff_from="last")`, draft-first builds).
-- `skills/luaward-workspace/SKILL.md`: Workspace, build promotion, license keys, and error triage workflows.
-- `skills/luaward-live-qa/SKILL.md`: Live game QA, profiling, in-game UI interaction with Pulse, and PNG comparison.
+- `skills/luaward-get-started/SKILL.md`: Workspace onboarding, connection verification, and routing across Luaward skills.
+- `skills/luaward-workspace/SKILL.md`: Projects, protected builds, draft -> test -> promote, build comparisons, canary rollouts, and update logs.
+- `skills/luaward-pulse/SKILL.md`: Live game inspection, profiling, UI automation, server rejoin, and resource cleanup with Pulse.
+- `skills/luau-performance/SKILL.md`: Portable Luau performance optimization guide for raw Luau and protected/compiled builds alike.
+- `skills/luaward-keys-gateways/SKILL.md`: License keys, limits, HWID resets, key systems, multi-game gateways, services, whitelists, and player moderation.
+- `skills/luaward-player-support/SKILL.md`: Production error triage, player conversations and broadcasts, audit logs, webhooks, and Discord connections.
 - `.claude-plugin/marketplace.json`: Marketplace catalog metadata for Claude Code (`/plugin marketplace add luaward/plugin`).
 - `.codex-plugin/plugin.json`, `.codex-plugin/mcp.json`, and `.agents/plugins/marketplace.json`: Codex & ChatGPT plugin manifest, MCP config, and repo marketplace catalog (`codex plugin marketplace add luaward/plugin`).
 
